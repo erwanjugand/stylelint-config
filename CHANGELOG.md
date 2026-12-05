@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/erwanjugand/stylelint-config/compare/v3.0.0...v3.0.1) (2026-12-05)
+
+### Chore
+
+* **deps:** lock file maintenance ([#28](https://github.com/erwanjugand/stylelint-config/issues/28)) ([c8113ad](https://github.com/erwanjugand/stylelint-config/commit/c8113ada71d6e5a5ba4454797361c7cfc70ea8c3))
+* **deps:** update all non-major dependencies ([#27](https://github.com/erwanjugand/stylelint-config/issues/27)) ([2acebc2](https://github.com/erwanjugand/stylelint-config/commit/2acebc27f04051d5df01fa485309a34180bd1aa1))
+
 ## [3.0.0](https://github.com/erwanjugand/stylelint-config/compare/v2.0.1...v3.0.0) (2026-11-28)
 
 ### ⚠ BREAKING CHANGES
